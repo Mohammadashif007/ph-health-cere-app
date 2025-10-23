@@ -1,7 +1,8 @@
 import express, { NextFunction, Request, Response } from "express";
 import { UserControllers } from "./user.controller";
-import { fileUploader } from "../../helper/fileUpload";
+
 import { UserValidation } from "./user.validation";
+import { fileUploader } from "../../helper/fileUpload";
 
 const router = express.Router();
 

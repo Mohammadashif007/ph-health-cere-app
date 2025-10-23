@@ -5,13 +5,12 @@ import sendResponse from "../../shared/sendResponse";
 import httpStatus from "http-status";
 
 const createPatient = catchAsync(async (req: Request, res: Response) => {
-    // const result = await UserServices.createPatient(req.body);
-    console.log(req.body);
+    const result = await UserServices.createPatient(req);
     sendResponse(res, {
         statusCode: httpStatus.CREATED,
         success: true,
         message: "User created successfully",
-        data: "result",
+        data: result,
     });
 });
 
